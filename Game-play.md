@@ -1,0 +1,1 @@
+This page describes the rules for one _game_ between two Sorts. A game can end in a tie. When there is a need for any potential ties to be broken, multiple games may be required.
