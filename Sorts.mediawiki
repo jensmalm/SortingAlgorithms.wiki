@@ -1,0 +1,42 @@
+Here is a description of the sorting algorithms that compete in this program.
+
+==Bozo==
+
+With a time of O(n*n!), the worst algorithm in the list. Randomly shuffle the array (uniformly picking one of the n! possible permutations) until it happens to be sorted. This algorithm can only sort arrays of length 8 in a reasonable time. For arrays of any other length, the best Bozo can hope for is a tie (that is, if its opponent also can't sort the array in a reasonable time.) However, with arrays of length 8, Bozo sometimes wins. For example, it has a huge advantage over Counting when it comes to arrays of length 8, because Counting Sort must run through an array of size k, where k is the number of possible values elements of the array can take.
+
+==Bubble==
+
+The standard (O(n^2)) Bubble sort.
+
+==Cocktail==
+
+Another O(n^2) sort. See https://en.wikipedia.org/wiki/Cocktail_shaker_sort
+
+==Counting==
+
+Creates a long array called *counts* such that counts[i] is equal to the number of occurrences of i in the input array. This method is O(n+k), where k is the number of possible values an element of the input array can take. In this setting, k is small, so this sort is very good, but its Achilles heel is short arrays. In any given matchup, Counting Sort is favored, but it has a terrible habit of being upset when faced with a short array.
+
+==DualPivotQuick==
+
+QuickSort, with two pivots, randomly chosen from all the indices in the array.
+
+==Insertion==
+
+The standard Insertion sort. While it has a slow O(n^2) runtime, it is the fastest sort here on short arrays, and thus it pulls off upsets against some of the better sorts when they are both given short arrays.
+
+==Quick==
+
+The standard O(n log n) QuickSort.
+
+==Selection==
+
+The standard (O(n^2)) Selection sort.
+
+==Shell==
+
+See https://en.wikipedia.org/wiki/Shellsort
+
+==Tree==
+
+Adds all the elements of the array successively into a BinarySearchTree data structure, where the left child of any given node has a smaller value, and the right has a greater one. Obtains the elements in sorted order by removing the leftmost leaf at all times. This is O(n^2) in the worst case, for example if the array was already sorted, but given that in our setting the arrays are random, it usually exhibits O(n log n) behavior.
+
